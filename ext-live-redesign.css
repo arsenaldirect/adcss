@@ -168,6 +168,12 @@ body.page-homepage #skip-to-content > div:nth-child(7) > div.amplience__content-
 }
 */
 
+/* Temporarily hide Apple Pay across My Bag and Checkout */
+div:has(> #apple-btn-cart),
+#applepay-payment-method {
+    display: none !important;
+}
+
 /* ref Fu 12/02/26 to address app webview background */
 html {
 background: white

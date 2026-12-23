@@ -122,9 +122,3 @@ body.pageLabel--blackfriday div.amplience__content-type-9-shop-by-player h3{
 html {
 background: white
 }
-
-/* Temporarily hide Apple Pay across My Bag and Checkout */
-div:has(> #apple-btn-cart),
-#applepay-payment-method {
-    display: none !important;
-}
