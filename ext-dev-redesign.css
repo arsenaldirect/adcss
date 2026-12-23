@@ -123,3 +123,8 @@ html {
 background: white
 }
 
+/* Temporarily hide Apple Pay across My Bag and Checkout */
+div:has(> #apple-btn-cart),
+#applepay-payment-method {
+    display: none !important;
+}
